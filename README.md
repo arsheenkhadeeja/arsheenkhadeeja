@@ -11,28 +11,36 @@ Building **Edge AI**, **Deep Learning**, **Embedded / IoT Systems**, and **Data 
 
 ## Featured Projects
 
-### 1. [Adaptive Early-Exit INT8 CNN for Real-Time Industrial Fault Detection](https://github.com/arsheencodes/adaptive-int8-dnn-edge-fault-detection)
+### 1. [Adaptive Early-Exit INT8 CNN for Real-Time Industrial Fault Detection](https://github.com/arsheenkhadeeja/adaptive-int8-dnn-edge-fault-detection)
 *M.Tech Project*
 - Designed a 3-stage CNN with two confidence-based early exits for 10-class bearing fault classification (CWRU dataset): **99.13% test accuracy**, with **69.42%** of inputs exiting early to save compute.
 - Applied **INT8 quantization** via TensorFlow Lite, shrinking model size by **68.17%** (`402.06 KB` → `127.98 KB`).
 - Deployed and benchmarked on **Raspberry Pi 4**: **1.208 ms** mean latency (~39% lower than Float32 at `1.993 ms` and ~24% lower than full INT8 at `1.586 ms`).
 - **Stack:** Python, TensorFlow/Keras, TensorFlow Lite, Raspberry Pi 4
 
-### 2. [Power Quality Disturbance Detection and Classification Using Deep Learning](https://github.com/arsheencodes/PQD-Detection-DeepLearning)
+### 2. [Power Quality Disturbance Detection and Classification Using Deep Learning](https://github.com/arsheenkhadeeja/PQD-Detection-DeepLearning)
 *Research Paper*
 - Built an end-to-end Python signal-processing pipeline generating **1,500 synthetic signals** across 5 disturbance classes with Gaussian noise (`~10 dB SNR`), transformed into **STFT spectrograms** for CNN classification.
 - Achieved **95%–98% accuracy**, outperforming published Decision Tree, SVM, and ELM benchmarks (~88%–93%).
 - Demonstrated live microphone-based inference at **< 50 ms latency** on a CPU-only laptop.
 - **Stack:** Python, TensorFlow, scikit-learn, STFT, Signal Processing
 
-### 3. [IoT-Based Reptile Risk Management System for Farmers](https://github.com/arsheencodes/iot-reptile-risk-management)
+### 3. [DataPulse – Intelligent Data Quality & Anomaly Monitoring Platform](https://github.com/arsheenkhadeeja/YOUR-REPO-NAME)
+*Nightshift Hackathon Project*
+- Built an agent-based data-engineering pipeline that ingests transaction data, detects quality issues and anomalies, investigates root causes, repairs or quarantines records, and validates the output through a **7-stage orchestrated workflow**.
+- Processed **10,200 records**: flagged **507 missing customer IDs**, **200 duplicate transaction IDs** and schema drift, and detected outliers with **Z-score (292)** and **IQR (656)** methods plus **PSI** distribution-drift monitoring.
+- Developed specialised **Data Quality, Repair and Validation agents** that repaired **9,500 records** and quarantined **700** for review, passing **8/8 automated validation checks** including record conservation.
+- Delivered a **Streamlit dashboard** with execution history and machine-readable JSON reports. The full pipeline runs in **~7.7 s**.
+-  **Stack:** Python, SQL, DuckDB, Pandas, NumPy, PyArrow, Streamlit, Multi-Agent Workflows
+
+### 4. [IoT-Based Reptile Risk Management System for Farmers](https://github.com/arsheenkhadeeja/iot-reptile-risk-management)
 *Published Research — [IJSRED, Vol. 8, Issue 2 (Mar–Apr 2025)](https://www.researchgate.net/profile/Arsheen-Khadeeja)*
 - Engineered an off-grid multi-sensor detection system (**PIR, camera, thermal, acoustic**) on **Raspberry Pi 4** running a **TensorFlow Lite** snake-detection model with buzzer/LED alerts and mobile notifications via **ESP8266 Wi-Fi**.
 - Developed **C++ firmware** for an **Arduino Nano** body-temperature module (`MLX90614` infrared sensor) flagging unsafe readings to the Pi over **GPIO**.
 - Integrated solar panel charging with battery backup for field operation.
 - **Stack:** Python, C++, OpenCV, TensorFlow Lite, Raspberry Pi 4, Arduino Nano, ESP8266
 
-### 4. [Sales and Profit Analysis of Superstore Data Using Power BI](https://github.com/arsheencodes/superstore-sales-profit-powerbi)
+### 5. [Sales and Profit Analysis of Superstore Data Using Power BI](https://github.com/arsheenkhadeeja/superstore-sales-profit-powerbi)
 *Case Study, Mtech*
 - Analyzed a 21-column retail orders dataset (`2.30M` Total Sales, `286.40K` Total Profit, `12.47%` Profit Margin) using **Power Query** and **Excel**.
 - Built an interactive **Power BI** dashboard with KPI cards, slicers, regional maps, yearly line trends, column charts, treemaps, and donut charts.
@@ -43,10 +51,13 @@ Building **Edge AI**, **Deep Learning**, **Embedded / IoT Systems**, and **Data 
 
 ## Technical Skills
 
-- **Languages:** Python, Embedded C, C, C++ (Arduino)
-- **ML, Deep Learning & Edge AI:** TensorFlow, Keras, TensorFlow Lite, INT8 Quantization, Early-Exit Networks, CNN, scikit-learn, OpenCV, STFT Feature Extraction
-- **Embedded & IoT:** Raspberry Pi 4, Arduino Nano, ESP8266, GPIO, Multi-Sensor Interfacing (PIR, MLX90614 Thermal, Acoustic, Camera), Wi-Fi Telemetry, Solar/Battery Systems
-- **Data & BI:** Power BI (DAX, Power Query, Dashboards, KPIs), Microsoft Excel, Data Preprocessing & Augmentation, Performance Benchmarking
+## Technical Skills
+
+- **Languages & Data:** Python, SQL, Pandas, NumPy, PyArrow, DuckDB
+- **ML, Deep Learning & Edge AI:** TensorFlow, Keras, TensorFlow Lite, INT8 Quantization, Early-Exit Networks, CNN, scikit-learn, OpenCV, STFT Feature Extraction, Model Evaluation & Optimization
+- **Data Quality & Feature Engineering:** Data Validation, Anomaly Detection (Z-score, IQR, PSI Drift), Multi-Agent Workflows, Synthetic Data Generation
+- **Analytics & Visualization:** Power BI (DAX, Power Query, Dashboards, KPIs), Streamlit, Microsoft Excel
+- **Cloud & Deployment:** TensorFlow Lite, Raspberry Pi 4 Edge Deployment, AWS
 
 ---
 
