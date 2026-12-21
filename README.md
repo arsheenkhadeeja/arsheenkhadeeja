@@ -25,7 +25,7 @@ Building **Edge AI**, **Deep Learning**, **Embedded / IoT Systems**, and **Data 
 - Demonstrated live microphone-based inference at **< 50 ms latency** on a CPU-only laptop.
 - **Stack:** Python, TensorFlow, scikit-learn, STFT, Signal Processing
 
-### 3. [DataPulse – Intelligent Data Quality & Anomaly Monitoring Platform](https://github.com/arsheenkhadeeja/YOUR-REPO-NAME)
+### 3. [DataPulse – Intelligent Data Quality & Anomaly Monitoring Platform](https://github.com/arsheenkhadeeja/DataPulse)
 *Nightshift Hackathon Project*
 - Built an agent-based data-engineering pipeline that ingests transaction data, detects quality issues and anomalies, investigates root causes, repairs or quarantines records, and validates the output through a **7-stage orchestrated workflow**.
 - Processed **10,200 records**: flagged **507 missing customer IDs**, **200 duplicate transaction IDs** and schema drift, and detected outliers with **Z-score (292)** and **IQR (656)** methods plus **PSI** distribution-drift monitoring.
